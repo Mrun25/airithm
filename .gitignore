@@ -1,0 +1,8 @@
+data/mnist/*.gz
+models/*.pkl
+models/*.task
+assets/input_hand.mp4
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/

@@ -1,0 +1,254 @@
+{
+  "cases": 200,
+  "seed": 4242,
+  "gap_ratio": 0.24,
+  "absorb_ratio": 0.0,
+  "expression_accuracy": 0.88,
+  "answer_accuracy": 0.88,
+  "segmentation_accuracy": 0.955,
+  "symbols_scored": 525,
+  "symbol_accuracy": 0.9676,
+  "per_class": {
+    "*": {
+      "n": 28,
+      "accuracy": 1.0
+    },
+    "+": {
+      "n": 35,
+      "accuracy": 0.971
+    },
+    "-": {
+      "n": 33,
+      "accuracy": 1.0
+    },
+    "0": {
+      "n": 51,
+      "accuracy": 0.961
+    },
+    "1": {
+      "n": 44,
+      "accuracy": 0.977
+    },
+    "2": {
+      "n": 39,
+      "accuracy": 0.974
+    },
+    "3": {
+      "n": 30,
+      "accuracy": 0.933
+    },
+    "4": {
+      "n": 36,
+      "accuracy": 0.944
+    },
+    "5": {
+      "n": 50,
+      "accuracy": 1.0
+    },
+    "6": {
+      "n": 45,
+      "accuracy": 1.0
+    },
+    "7": {
+      "n": 44,
+      "accuracy": 0.977
+    },
+    "8": {
+      "n": 52,
+      "accuracy": 0.981
+    },
+    "9": {
+      "n": 38,
+      "accuracy": 0.842
+    }
+  },
+  "top_confusions": [
+    {
+      "truth": "9",
+      "predicted": "7",
+      "count": 2
+    },
+    {
+      "truth": "9",
+      "predicted": "4",
+      "count": 2
+    },
+    {
+      "truth": "8",
+      "predicted": "6",
+      "count": 1
+    },
+    {
+      "truth": "0",
+      "predicted": "3",
+      "count": 1
+    },
+    {
+      "truth": "3",
+      "predicted": "5",
+      "count": 1
+    },
+    {
+      "truth": "7",
+      "predicted": "2",
+      "count": 1
+    },
+    {
+      "truth": "0",
+      "predicted": "4",
+      "count": 1
+    },
+    {
+      "truth": "4",
+      "predicted": "6",
+      "count": 1
+    },
+    {
+      "truth": "3",
+      "predicted": "2",
+      "count": 1
+    },
+    {
+      "truth": "9",
+      "predicted": "8",
+      "count": 1
+    }
+  ],
+  "failures": [
+    {
+      "tokens": "65+4=",
+      "read": "55+61",
+      "answer": "116",
+      "truth_answer": "69",
+      "groups": 6,
+      "expected_groups": 5,
+      "error": null
+    },
+    {
+      "tokens": "8-4=",
+      "read": "8-14",
+      "answer": "-6",
+      "truth_answer": "4",
+      "groups": 5,
+      "expected_groups": 4,
+      "error": null
+    },
+    {
+      "tokens": "7*8=",
+      "read": "7\u00d76",
+      "answer": "42",
+      "truth_answer": "56",
+      "groups": 4,
+      "expected_groups": 4,
+      "error": null
+    },
+    {
+      "tokens": "4+42=",
+      "read": "91+42",
+      "answer": "133",
+      "truth_answer": "46",
+      "groups": 6,
+      "expected_groups": 5,
+      "error": null
+    },
+    {
+      "tokens": "02*01=",
+      "read": "32\u00d701",
+      "answer": "32",
+      "truth_answer": "2",
+      "groups": 6,
+      "expected_groups": 6,
+      "error": null
+    },
+    {
+      "tokens": "95=",
+      "read": "75",
+      "answer": "75",
+      "truth_answer": "95",
+      "groups": 3,
+      "expected_groups": 3,
+      "error": null
+    },
+    {
+      "tokens": "29+0=",
+      "read": "27+0",
+      "answer": "27",
+      "truth_answer": "29",
+      "groups": 5,
+      "expected_groups": 5,
+      "error": null
+    },
+    {
+      "tokens": "19+32=",
+      "read": "19+52",
+      "answer": "71",
+      "truth_answer": "51",
+      "groups": 6,
+      "expected_groups": 6,
+      "error": null
+    },
+    {
+      "tokens": "74=",
+      "read": "24",
+      "answer": "24",
+      "truth_answer": "74",
+      "groups": 3,
+      "expected_groups": 3,
+      "error": null
+    },
+    {
+      "tokens": "43=",
+      "read": "463",
+      "answer": "463",
+      "truth_answer": "43",
+      "groups": 4,
+      "expected_groups": 3,
+      "error": null
+    },
+    {
+      "tokens": "30*34=",
+      "read": "34\u00d736",
+      "answer": "1224",
+      "truth_answer": "1020",
+      "groups": 6,
+      "expected_groups": 6,
+      "error": null
+    },
+    {
+      "tokens": "4=",
+      "read": "14",
+      "answer": "14",
+      "truth_answer": "4",
+      "groups": 3,
+      "expected_groups": 2,
+      "error": null
+    },
+    {
+      "tokens": "78-64=",
+      "read": "78-661",
+      "answer": "-583",
+      "truth_answer": "14",
+      "groups": 7,
+      "expected_groups": 6,
+      "error": null
+    },
+    {
+      "tokens": "39=",
+      "read": "28",
+      "answer": "28",
+      "truth_answer": "39",
+      "groups": 3,
+      "expected_groups": 3,
+      "error": null
+    },
+    {
+      "tokens": "90-90=",
+      "read": "50-90",
+      "answer": "-40",
+      "truth_answer": "0",
+      "groups": 6,
+      "expected_groups": 6,
+      "error": null
+    }
+  ]
+}
